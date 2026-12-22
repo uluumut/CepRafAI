@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1027665245959",
+    "project_id": "ceprafai",
+    "storage_bucket": "ceprafai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1027665245959:android:3fc4bb3542311e5157b7a2",
+        "android_client_info": {
+          "package_name": "com.cepraf.ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpEwSAJ2MXmXJF6UnVykZgviJCENhxYwY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Ara"
+        app:actionViewClass="androidx.appcompat.widget.SearchView"
+        app:showAsAction="always|collapseActionView" />
+
+    <item
+        android:id="@+id/action_favorites"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Favoriler"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_ai_daily"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="Günün Kitabı AI"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_profile"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Profil ve Siparişler"
+        app:showAsAction="never" />
+</menu>
